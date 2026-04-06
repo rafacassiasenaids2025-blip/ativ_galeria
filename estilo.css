@@ -1,0 +1,129 @@
+/* Configurações Gerais - Light Theme */
+body {
+    background-color: #ffffff; /* Fundo Branco solicitado */
+    color: #333333;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.main-header {
+    background-color: #f8f8f8;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    margin: 0;
+    color: #1a1a1a;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #777;
+    margin-top: 5px;
+}
+
+/* Galeria */
+.galeria-artistica {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.nome-categoria {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: #222;
+    border-bottom: 2px solid #333;
+    display: inline-block;
+    margin: 40px 0 20px 0;
+    padding-bottom: 5px;
+}
+
+/* Flexbox e Regra de Porcentagem (30%) */
+.cards-wrapper {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card-pintura {
+    /* REGRA TÉCNICA: Largura em 30% conforme a imagem do exercício */
+    width: 30%; 
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card-pintura:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.moldura {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+
+.moldura img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Faz a imagem preencher o espaço sem deformar */
+    display: block;
+}
+
+.info {
+    padding: 20px;
+    text-align: center;
+}
+
+.info h4 {
+    margin: 0;
+    font-family: 'Lora', serif;
+    font-size: 1.1rem;
+    color: #1a1a1a;
+}
+
+.info p {
+    margin: 5px 0 0 0;
+    color: #d4af37; /* Tom dourado para o nome do artista */
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Rodapé */
+.main-footer {
+    text-align: center;
+    padding: 40px;
+    color: #999;
+    font-size: 0.8rem;
+    border-top: 1px solid #f0f0f0;
+    margin-top: 40px;
+}
+
+/* Responsividade para testes Mobile (iPhone / Samsung) */
+@media (max-width: 800px) {
+    .card-pintura {
+        width: 48%; /* 2 por linha em tablets */
+    }
+}
+
+@media (max-width: 500px) {
+    .card-pintura {
+        width: 100%; /* 1 por linha em celulares */
+        margin-bottom: 15px;
+    }
+}
